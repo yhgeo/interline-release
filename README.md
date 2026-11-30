@@ -11,7 +11,7 @@
 | 平台 | 当前版本 | 安装包 |
 |---|---|---|
 | iOS | 0.4.11 | [Interline-0.4.11.ipa](https://github.com/yhgeo/interline-release/releases/download/v0.4.11-ios/Interline-0.4.11.ipa) |
-| Android | 0.4.16 | [Interline-0.4.16.apk](https://github.com/yhgeo/interline-release/releases/download/v0.4.16/Interline-0.4.16.apk) |
+| Android | 0.4.17 | [Interline-0.4.17.apk](https://github.com/yhgeo/interline-release/releases/download/v0.4.17/Interline-0.4.17.apk) |
 
 App 内的「检查更新」读本仓的 `latest.json`。也可直接到 [Releases](https://github.com/yhgeo/interline-release/releases) 下载。
 
@@ -42,6 +42,9 @@ App 内的「检查更新」读本仓的 `latest.json`。也可直接到 [Releas
 状态不是「已获授权」时，点卡片里的「刷新授权」。批准后状态变为「本设备已获授权」，App 会自动取这本书的离线密钥。
 
 每本书单独授权：A 书授权不影响 B 书，吊销只停当前书。
+
+> 服务端可开启「新设备自动授权」：新设备注册后自动获得默认 1 天授权、CEK 3 分钟，
+> 期间无需管理员手动批准。参数由管理员在面板设置；关掉开关后恢复手动批准。
 
 ### 3. 选书、下载正文
 
