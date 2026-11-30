@@ -1,18 +1,18 @@
 {
   "version": "0.4.11",
   "build": 411,
-  "versionCode": 418,
-  "publishedAt": "2026-11-30T13:24:00.000Z",
-  "notes": "Android 0.4.18：取消授权后自动下载；授权/CEK 支持分钟-小时-天；设备详情显示精确时长；授权弹窗默认不勾书+永久；玄鉴网盘更新。",
+  "versionCode": 419,
+  "publishedAt": "2026-11-30T13:50:00.000Z",
+  "notes": "Android 0.4.19：修复 CEK 过期仍可读；授权类型预设联动（永久/试用）；授权区显示时长；Q 群 416751032。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.11-ios/Interline-0.4.11.ipa",
     "sha256": "7b11fd5d004778239082f60425fb3356cb8c83f6608319b8e0c3ac0009d61585",
     "minOS": "16.0"
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.18/Interline-0.4.18.apk",
-    "sha256": "6548987d1d6472f85168b09b5976e06e9ecfffca241ec160cd7a50d0a5d03d10",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.19/Interline-0.4.19.apk",
+    "sha256": "3d600e0c4abd210240585da21a79e5449e3a95d2442a46b55e0a611e4292be4f",
     "minSdk": 26
   },
-  "notesUrl": "notes/0.4.18.md"
+  "notesUrl": "notes/0.4.19.md"
 }
