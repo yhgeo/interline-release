@@ -1,9 +1,9 @@
 {
   "version": "0.4.12",
   "build": 412,
-  "versionCode": 423,
-  "publishedAt": "2026-12-02T05:33:00.000Z",
-  "notes": "Android 0.4.23：时间线上报修复；统计口径；五项零开销加固（备份/私钥/日志/时钟/pin）。",
+  "versionCode": 424,
+  "publishedAt": "2026-12-02T05:54:00.000Z",
+  "notes": "Android 0.4.24：时间线上报修复；manifest.sections 通用区块；玄鉴正文 1641 章。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.12-ios/Interline-0.4.12.ipa",
     "sha256": "8fd187324d5caecf31b228ccc682258e2da512a26af83e6eb8a4c30a2f321257",
@@ -11,9 +11,9 @@
     "size": 1857988
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.23/Interline-0.4.23.apk",
-    "sha256": "736f340a21c4c299a1c6c8b97d62ea763556a5641effc2bf03a948b942f5e9a4",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.24/Interline-0.4.24.apk",
+    "sha256": "d7ef597ec37010146c8351ca2c5335b5d943505cd24db72fa0ea8bdacb6fa423",
     "minSdk": 26
   },
-  "notesUrl": "notes/0.4.23.md"
+  "notesUrl": "notes/0.4.24.md"
 }
