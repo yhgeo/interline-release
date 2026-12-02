@@ -1,9 +1,9 @@
 {
   "version": "0.4.12",
   "build": 412,
-  "versionCode": 422,
-  "publishedAt": "2026-12-01T03:38:00.000Z",
-  "notes": "Android 0.4.22：顶部信息带（章节/时间/页码）；试用过期显示已过期并留在试用 tab；面板 tab 顺序调整。",
+  "versionCode": 423,
+  "publishedAt": "2026-12-02T05:33:00.000Z",
+  "notes": "Android 0.4.23：时间线上报修复；统计口径；五项零开销加固（备份/私钥/日志/时钟/pin）。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.12-ios/Interline-0.4.12.ipa",
     "sha256": "8fd187324d5caecf31b228ccc682258e2da512a26af83e6eb8a4c30a2f321257",
@@ -11,9 +11,9 @@
     "size": 1857988
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.22/Interline-0.4.22.apk",
-    "sha256": "1e7a9d0775d4206881f58a0245adb83b90bff31a25bf444a157f9b12591f1a08",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.23/Interline-0.4.23.apk",
+    "sha256": "736f340a21c4c299a1c6c8b97d62ea763556a5641effc2bf03a948b942f5e9a4",
     "minSdk": 26
   },
-  "notesUrl": "notes/0.4.22.md"
+  "notesUrl": "notes/0.4.23.md"
 }
