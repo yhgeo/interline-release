@@ -2,13 +2,13 @@
   "version": "0.4.15",
   "build": 415,
   "versionCode": 426,
-  "publishedAt": "2026-12-02T07:47:00.000Z",
-  "notes": "iOS 0.4.14：字号 34 / CEK 拦截补齐 + 单调时钟 + 阅读页续期状态 / 资料文件下载与 QuickLook / 卡片重排 / 进度平滑 / 公钥 TOFU。",
+  "publishedAt": "2026-12-02T17:17:00.000Z",
+  "notes": "iOS 0.4.15：评论挂载后即时刷新；目录定位当前章；卷头展开不再位移。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.15-ios/Interline-0.4.15.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "cfaffba878ca8d9ca50fc2daa41d4f3bd08e0e6ba1df90e6d398f67f5c619077",
     "minOS": "16.0",
-    "size": 0
+    "size": 1905690
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.26/Interline-0.4.26.apk",
