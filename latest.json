@@ -1,9 +1,9 @@
 {
   "version": "0.4.12",
   "build": 412,
-  "versionCode": 424,
-  "publishedAt": "2026-12-02T05:54:00.000Z",
-  "notes": "Android 0.4.24：时间线上报修复；manifest.sections 通用区块；玄鉴正文 1641 章。",
+  "versionCode": 425,
+  "publishedAt": "2026-12-02T06:43:00.000Z",
+  "notes": "Android 0.4.25：CEK 翻页/切章拦截；时间线版本；资料文件下载与打开；卡片重排。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.12-ios/Interline-0.4.12.ipa",
     "sha256": "8fd187324d5caecf31b228ccc682258e2da512a26af83e6eb8a4c30a2f321257",
@@ -11,9 +11,9 @@
     "size": 1857988
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.24/Interline-0.4.24.apk",
-    "sha256": "d7ef597ec37010146c8351ca2c5335b5d943505cd24db72fa0ea8bdacb6fa423",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.25/Interline-0.4.25.apk",
+    "sha256": "3de7a459531bc18731eb3ea2b4830b437e7f9aa6310b976bab772693f39317c7",
     "minSdk": 26
   },
-  "notesUrl": "notes/0.4.24.md"
+  "notesUrl": "notes/0.4.25.md"
 }
