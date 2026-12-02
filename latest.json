@@ -2,18 +2,18 @@
   "version": "0.4.13",
   "build": 413,
   "versionCode": 426,
-  "publishedAt": "2026-12-02T07:02:00.000Z",
-  "notes": "Android 0.4.26：资料下载后按钮状态刷新；文件名兜底；下载方式文案。",
+  "publishedAt": "2026-12-02T07:41:00.000Z",
+  "notes": "iOS 0.4.13：字号 34 / CEK 拦截补齐 + 单调时钟 / 资料文件下载与 QuickLook / 卡片重排 / 下载进度平滑 / 公钥 TOFU。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.13-ios/Interline-0.4.13.ipa",
-    "sha256": "8fd187324d5caecf31b228ccc682258e2da512a26af83e6eb8a4c30a2f321257",
+    "sha256": "e557460a438a10c11fd9d967db7c16cde802490512936d36da9fc4d05ecf5297",
     "minOS": "16.0",
-    "size": 1857988
+    "size": 1903146
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.26/Interline-0.4.26.apk",
     "sha256": "2d298e6986753d5661ced621ed5b1b005f4d2aad2651d7a7d9b06947913063bf",
     "minSdk": 26
   },
-  "notesUrl": "notes/0.4.26.md"
+  "notesUrl": "notes/0.4.13-ios.md"
 }
