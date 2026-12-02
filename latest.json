@@ -1,11 +1,11 @@
 {
-  "version": "0.4.12",
-  "build": 412,
+  "version": "0.4.13",
+  "build": 413,
   "versionCode": 426,
   "publishedAt": "2026-12-02T07:02:00.000Z",
   "notes": "Android 0.4.26：资料下载后按钮状态刷新；文件名兜底；下载方式文案。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.12-ios/Interline-0.4.12.ipa",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.13-ios/Interline-0.4.13.ipa",
     "sha256": "8fd187324d5caecf31b228ccc682258e2da512a26af83e6eb8a4c30a2f321257",
     "minOS": "16.0",
     "size": 1857988
