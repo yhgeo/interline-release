@@ -2,13 +2,13 @@
   "version": "0.4.14",
   "build": 414,
   "versionCode": 426,
-  "publishedAt": "2026-12-02T07:41:00.000Z",
-  "notes": "iOS 0.4.13：字号 34 / CEK 拦截补齐 + 单调时钟 / 资料文件下载与 QuickLook / 卡片重排 / 下载进度平滑 / 公钥 TOFU。",
+  "publishedAt": "2026-12-02T07:47:00.000Z",
+  "notes": "iOS 0.4.14：字号 34 / CEK 拦截补齐 + 单调时钟 + 阅读页续期状态 / 资料文件下载与 QuickLook / 卡片重排 / 进度平滑 / 公钥 TOFU。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.14-ios/Interline-0.4.14.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "2ab42f0375018d2ec66ed5ef0fead39fc7add0f1ae6b961c2e48a882e0e8d4c6",
     "minOS": "16.0",
-    "size": 0
+    "size": 1906344
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.26/Interline-0.4.26.apk",
