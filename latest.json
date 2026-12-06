@@ -1,23 +1,23 @@
 {
-  "version": "0.4.17",
-  "build": 417,
-  "versionCode": 428,
+  "version": "0.4.18",
+  "build": 418,
+  "versionCode": 429,
   "publishedAt": "2026-12-06T10:55:00.000Z",
-  "notes": "iOS 0.4.17 / Android 0.4.28：iOS 翻页模式与字体下载；安卓字体清单收敛、评论跟随字体、字体并发下载修复。",
+  "notes": "iOS 0.4.18 / Android 0.4.29：iOS 翻页重写（不再卡死、页面按整行量化、段评跟随字体）；安卓分页段间距改段首，页底对齐。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.17-ios/Interline-0.4.17.ipa",
-    "sha256": "e59d59cd51e2088535fb174493c339030d45e2f665c2073f76d069377141550b",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.18-ios/Interline-0.4.18.ipa",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minOS": "16.0",
-    "size": 1947803,
-    "version": "0.4.17",
-    "build": 417
+    "size": 0,
+    "version": "0.4.18",
+    "build": 418
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.28/Interline-0.4.28.apk",
-    "sha256": "943dddd852872532bf4442005f4c4cc8162272dc54234a113616a09d96ac47f5",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.29/Interline-0.4.29.apk",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minSdk": 26,
-    "version": "0.4.28",
-    "versionCode": 428,
+    "version": "0.4.29",
+    "versionCode": 429,
     "size": 8476262
   },
   "notesUrl": "notes/0.4.27.md"
