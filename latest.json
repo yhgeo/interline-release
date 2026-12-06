@@ -1,9 +1,9 @@
 {
   "version": "0.4.27",
   "build": 427,
-  "versionCode": 429,
+  "versionCode": 430,
   "publishedAt": "2026-12-06T12:44:00.000Z",
-  "notes": "iOS 0.4.18 / Android 0.4.29：iOS 翻页重写（不再卡死、页面按整行量化、段评跟随字体）；安卓分页段间距改段首，页底对齐。",
+  "notes": "Android 0.4.30：修复读到章末自动跳到下一章末尾。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.27-ios/Interline-0.4.27.ipa",
     "sha256": "166c40da497393a76d2f34810486d5a9c6c31f86c51a0f53da5bd82c3f7d9834",
@@ -13,11 +13,11 @@
     "build": 427
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.29/Interline-0.4.29.apk",
-    "sha256": "b1404d960d4d486277aa65b14a84e32211c58272435242bb212d9ae6dcd96046",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.30/Interline-0.4.30.apk",
+    "sha256": "97e72433d2b40550387d0e89b9b928180174dfb56efba955d5236b30f9ec4495",
     "minSdk": 26,
-    "version": "0.4.29",
-    "versionCode": 429,
+    "version": "0.4.30",
+    "versionCode": 430,
     "size": 8476262
   },
   "notesUrl": "notes/0.4.27.md"
