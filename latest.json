@@ -6,18 +6,19 @@
   "notes": "iOS 0.4.16 / Android 0.4.27：修复更新检测永远提示可更新；字体选择与下载；首页书卡紧凑；稳定性与性能优化。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.16-ios/Interline-0.4.16.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "cba16a5c33e4bc000bc66379f8dd949ff26932d760be51156f569af4a9ade844",
     "minOS": "16.0",
-    "size": 0,
+    "size": 1907871,
     "version": "0.4.16",
     "build": 416
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.27/Interline-0.4.27.apk",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "426cde8b511dcc91f9a263688aa1b77edd4c78d17f77ce617765859ae2d4b335",
     "minSdk": 26,
     "version": "0.4.27",
-    "versionCode": 427
+    "versionCode": 427,
+    "size": 8476262
   },
   "notesUrl": "notes/0.4.27.md"
 }
