@@ -2,19 +2,19 @@
   "version": "0.4.17",
   "build": 417,
   "versionCode": 428,
-  "publishedAt": "2026-12-06T09:30:00.000Z",
+  "publishedAt": "2026-12-06T10:55:00.000Z",
   "notes": "iOS 0.4.17 / Android 0.4.28：iOS 翻页模式与字体下载；安卓字体清单收敛、评论跟随字体、字体并发下载修复。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.17-ios/Interline-0.4.17.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "e59d59cd51e2088535fb174493c339030d45e2f665c2073f76d069377141550b",
     "minOS": "16.0",
-    "size": 0,
+    "size": 1947803,
     "version": "0.4.17",
     "build": 417
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.28/Interline-0.4.28.apk",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "943dddd852872532bf4442005f4c4cc8162272dc54234a113616a09d96ac47f5",
     "minSdk": 26,
     "version": "0.4.28",
     "versionCode": 428,
