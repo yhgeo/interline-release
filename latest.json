@@ -2,13 +2,13 @@
   "version": "0.4.19",
   "build": 419,
   "versionCode": 429,
-  "publishedAt": "2026-12-06T11:10:00.000Z",
+  "publishedAt": "2026-12-06T11:20:00.000Z",
   "notes": "iOS 0.4.18 / Android 0.4.29：iOS 翻页重写（不再卡死、页面按整行量化、段评跟随字体）；安卓分页段间距改段首，页底对齐。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.19-ios/Interline-0.4.19.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "8736e4f05f33beca09d9858339ce9f2a4f128941dc11d80078a3401b2137dafe",
     "minOS": "16.0",
-    "size": 0,
+    "size": 1952118,
     "version": "0.4.19",
     "build": 419
   },
