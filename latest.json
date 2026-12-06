@@ -14,7 +14,7 @@
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.27/Interline-0.4.27.apk",
-    "sha256": "426cde8b511dcc91f9a263688aa1b77edd4c78d17f77ce617765859ae2d4b335",
+    "sha256": "80aa2636090b8c87421c47d05102c0e0c582ea4efd382ea9f6c30dcba2ea6232",
     "minSdk": 26,
     "version": "0.4.27",
     "versionCode": 427,
