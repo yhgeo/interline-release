@@ -2,23 +2,23 @@
   "version": "0.4.33",
   "build": 433,
   "versionCode": 435,
-  "publishedAt": "2026-12-18T14:05:00.000Z",
+  "publishedAt": "2026-12-18T14:22:00.000Z",
   "notes": "Android 0.4.35 / iOS 0.4.33：修复选中状态下手柄拖不动/一拖被当成点击取消；只在点其他段落时取消选中；iOS 手柄按下即拖。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.33-ios/Interline-0.4.33.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "b79296f1353b215fc29895429ef3bcbd96b9c6ae73cd89c99ad2168125c453db",
     "minOS": "16.0",
-    "size": 0,
+    "size": 2020066,
     "version": "0.4.33",
     "build": 433
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.35/Interline-0.4.35.apk",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "1e0da06bce867b09c6aeda9441c45565d6585b594cc482d6ce4e99978ce6987c",
     "minSdk": 26,
     "version": "0.4.35",
     "versionCode": 435,
-    "size": 0
+    "size": 8509030
   },
   "notesUrl": "notes/0.4.27.md"
 }
