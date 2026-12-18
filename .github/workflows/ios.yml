@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-15-intel   # macos-15(arm64) 池排队 15 分钟会被取消，换 Intel 池
+    runs-on: macos-15-intel   # Intel 池更稳（macos-15 arm64 池偶发排队被取消）
     timeout-minutes: 45
     steps:
       - name: Checkout private source

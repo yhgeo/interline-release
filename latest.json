@@ -2,13 +2,13 @@
   "version": "0.4.34",
   "build": 434,
   "versionCode": 436,
-  "publishedAt": "2026-12-18T15:30:00.000Z",
+  "publishedAt": "2026-12-18T15:40:00.000Z",
   "notes": "iOS 0.4.34 / Android 0.4.36：iOS 全量代码优化（选区只刷旧段/翻页帧缓存/分页裁剪/滑杆松手落盘/下载 sha 校验/同步标志修复/模块化拆分）；自签重签不再丢设备密钥；长按正文同时选词并呼出顶栏。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.34-ios/Interline-0.4.34.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "1392e6c9afcd3f46acd43dbfd8c39b4f8e4f17a88bb573eebf6f87410b99be2f",
     "minOS": "16.0",
-    "size": 0,
+    "size": 2038827,
     "version": "0.4.34",
     "build": 434
   },
