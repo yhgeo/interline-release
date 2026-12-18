@@ -1,24 +1,24 @@
 {
-  "version": "0.4.33",
-  "build": 433,
-  "versionCode": 435,
-  "publishedAt": "2026-12-18T14:22:00.000Z",
-  "notes": "Android 0.4.35 / iOS 0.4.33：修复选中状态下手柄拖不动/一拖被当成点击取消；只在点其他段落时取消选中；iOS 手柄按下即拖。",
+  "version": "0.4.34",
+  "build": 434,
+  "versionCode": 436,
+  "publishedAt": "2026-12-18T15:30:00.000Z",
+  "notes": "iOS 0.4.34 / Android 0.4.36：iOS 全量代码优化（选区只刷旧段/翻页帧缓存/分页裁剪/滑杆松手落盘/下载 sha 校验/同步标志修复/模块化拆分）；自签重签不再丢设备密钥；长按正文同时选词并呼出顶栏。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.33-ios/Interline-0.4.33.ipa",
-    "sha256": "b79296f1353b215fc29895429ef3bcbd96b9c6ae73cd89c99ad2168125c453db",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.34-ios/Interline-0.4.34.ipa",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minOS": "16.0",
-    "size": 2020066,
-    "version": "0.4.33",
-    "build": 433
+    "size": 0,
+    "version": "0.4.34",
+    "build": 434
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.35/Interline-0.4.35.apk",
-    "sha256": "1e0da06bce867b09c6aeda9441c45565d6585b594cc482d6ce4e99978ce6987c",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.36/Interline-0.4.36.apk",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minSdk": 26,
-    "version": "0.4.35",
-    "versionCode": 435,
-    "size": 8509030
+    "version": "0.4.36",
+    "versionCode": 436,
+    "size": 0
   },
   "notesUrl": "notes/0.4.27.md"
 }
