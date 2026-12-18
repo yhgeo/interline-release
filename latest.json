@@ -14,11 +14,11 @@
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.36/Interline-0.4.36.apk",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "950aae66f9e17dfa76bb3a1b168edc6761d766395b7f3cd207076708c1fe84df",
     "minSdk": 26,
     "version": "0.4.36",
     "versionCode": 436,
-    "size": 0
+    "size": 8509030
   },
   "notesUrl": "notes/0.4.27.md"
 }
