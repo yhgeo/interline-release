@@ -2,23 +2,23 @@
   "version": "0.4.32",
   "build": 432,
   "versionCode": 434,
-  "publishedAt": "2026-12-18T13:40:00.000Z",
+  "publishedAt": "2026-12-18T14:05:00.000Z",
   "notes": "Android 0.4.34 / iOS 0.4.32：长按按词选中（自建选区/按词分词）、悬浮菜单贴选区、点别处取消；手柄更准且不越界；收藏可跳转/可搜索。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.32-ios/Interline-0.4.32.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "96a1ac720737bdb2939f73d4b75638332a5905871deeeab8e4efa5ab33cf62ff",
     "minOS": "16.0",
-    "size": 0,
+    "size": 2019337,
     "version": "0.4.32",
     "build": 432
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.34/Interline-0.4.34.apk",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "eb9e6302aa14251e0ce5b599b6b944fe5b1f99e642aaeaca2277dd4817826dd1",
     "minSdk": 26,
     "version": "0.4.34",
     "versionCode": 434,
-    "size": 0
+    "size": 8509030
   },
   "notesUrl": "notes/0.4.27.md"
 }
