@@ -1,16 +1,16 @@
 {
-  "version": "0.4.28",
-  "build": 428,
+  "version": "0.4.29",
+  "build": 429,
   "versionCode": 431,
   "publishedAt": "2026-12-18T12:05:00.000Z",
-  "notes": "iOS 0.4.28：翻页跨章不再弹回前面章节；点状态栏回到当前章开头。",
+  "notes": "iOS 0.4.29：修复翻页模式正文空白。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.28-ios/Interline-0.4.28.ipa",
-    "sha256": "75f2d5256674e29a9908f79b84070b9b24aba202cbbf65e33ed4dcbfdb7d7462",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.29-ios/Interline-0.4.29.ipa",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minOS": "16.0",
-    "size": 1961997,
-    "version": "0.4.28",
-    "build": 428
+    "size": 0,
+    "version": "0.4.29",
+    "build": 429
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.31/Interline-0.4.31.apk",
