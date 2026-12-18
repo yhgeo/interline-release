@@ -1,9 +1,9 @@
 {
   "version": "0.4.34",
   "build": 434,
-  "versionCode": 436,
-  "publishedAt": "2026-12-18T15:40:00.000Z",
-  "notes": "iOS 0.4.34 / Android 0.4.36：iOS 全量代码优化（选区只刷旧段/翻页帧缓存/分页裁剪/滑杆松手落盘/下载 sha 校验/同步标志修复/模块化拆分）；自签重签不再丢设备密钥；长按正文同时选词并呼出顶栏。",
+  "versionCode": 437,
+  "publishedAt": "2026-12-18T16:05:32.000Z",
+  "notes": "Android 0.4.37：全量巡检（选区互斥/分页字体重排与跳转竞态/目录定位/预取卡死/时间线后台解析/评论包兜底/章号偏移不连续/滑杆草稿/搜索批量回传/弹层系统栏）+ 文件模块化拆分。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.34-ios/Interline-0.4.34.ipa",
     "sha256": "1392e6c9afcd3f46acd43dbfd8c39b4f8e4f17a88bb573eebf6f87410b99be2f",
@@ -13,12 +13,12 @@
     "build": 434
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.36/Interline-0.4.36.apk",
-    "sha256": "950aae66f9e17dfa76bb3a1b168edc6761d766395b7f3cd207076708c1fe84df",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.37/Interline-0.4.37.apk",
+    "sha256": "a50da4e2007ed5ec569d01ad9daf708cb83f9877521311159b3107366e030c13",
     "minSdk": 26,
-    "version": "0.4.36",
-    "versionCode": 436,
-    "size": 8509030
+    "version": "0.4.37",
+    "versionCode": 437,
+    "size": 8525414
   },
-  "notesUrl": "notes/0.4.27.md"
+  "notesUrl": "notes/0.4.37.md"
 }
