@@ -1,24 +1,24 @@
 {
-  "version": "0.4.31",
-  "build": 431,
-  "versionCode": 433,
+  "version": "0.4.32",
+  "build": 432,
+  "versionCode": 434,
   "publishedAt": "2026-12-18T13:40:00.000Z",
-  "notes": "iOS 0.4.31 / Android 0.4.33：长按按词选中、手柄可拖动调整、菜单贴着选区悬浮、点别处取消；顶栏换单色书签放大镜图标。",
+  "notes": "Android 0.4.34 / iOS 0.4.32：长按按词选中（自建选区/按词分词）、悬浮菜单贴选区、点别处取消；手柄更准且不越界；收藏可跳转/可搜索。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.31-ios/Interline-0.4.31.ipa",
-    "sha256": "c40c80b331a079fe9bd9571ad9947042ce9a8d112d064a4c844d26c753ec4716",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.32-ios/Interline-0.4.32.ipa",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minOS": "16.0",
-    "size": 2017265,
-    "version": "0.4.31",
-    "build": 431
+    "size": 0,
+    "version": "0.4.32",
+    "build": 432
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.33/Interline-0.4.33.apk",
-    "sha256": "f67646f4acd3914328868438534549f0e1caf0dac40884a0613afa2dc09939d2",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.34/Interline-0.4.34.apk",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minSdk": 26,
-    "version": "0.4.33",
-    "versionCode": 433,
-    "size": 8509030
+    "version": "0.4.34",
+    "versionCode": 434,
+    "size": 0
   },
   "notesUrl": "notes/0.4.27.md"
 }
