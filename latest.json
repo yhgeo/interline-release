@@ -1,16 +1,16 @@
 {
-  "version": "0.4.27",
-  "build": 427,
+  "version": "0.4.28",
+  "build": 428,
   "versionCode": 431,
   "publishedAt": "2026-12-06T12:44:00.000Z",
-  "notes": "Android 0.4.31：翻页跨章不再跳到下下章；底部系统导航栏配色跟随主题；翻页标题与正文留白；新增「显示系统状态栏」开关；设置页整理。",
+  "notes": "iOS 0.4.28：翻页跨章不再弹回前面章节；点状态栏回到当前章开头。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.27-ios/Interline-0.4.27.ipa",
-    "sha256": "166c40da497393a76d2f34810486d5a9c6c31f86c51a0f53da5bd82c3f7d9834",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.28-ios/Interline-0.4.28.ipa",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minOS": "16.0",
-    "size": 1961216,
-    "version": "0.4.27",
-    "build": 427
+    "size": 0,
+    "version": "0.4.28",
+    "build": 428
   },
   "android": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.31/Interline-0.4.31.apk",
