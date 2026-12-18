@@ -2,13 +2,13 @@
   "version": "0.4.29",
   "build": 429,
   "versionCode": 431,
-  "publishedAt": "2026-12-18T12:05:00.000Z",
+  "publishedAt": "2026-12-18T12:24:00.000Z",
   "notes": "iOS 0.4.29：修复翻页模式正文空白。",
   "ios": {
     "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.29-ios/Interline-0.4.29.ipa",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "14708489517cb02b01a060d423f304d536c64eacc977ffa74b974b5cc59ab617",
     "minOS": "16.0",
-    "size": 0,
+    "size": 1962335,
     "version": "0.4.29",
     "build": 429
   },
