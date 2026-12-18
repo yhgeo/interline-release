@@ -1,24 +1,24 @@
 {
-  "version": "0.4.29",
-  "build": 429,
-  "versionCode": 431,
+  "version": "0.4.30",
+  "build": 430,
+  "versionCode": 432,
   "publishedAt": "2026-12-18T12:24:00.000Z",
-  "notes": "iOS 0.4.29：修复翻页模式正文空白。",
+  "notes": "iOS 0.4.30 / Android 0.4.32：长按正文选中句子（复制/收藏/搜索）；搜索与收藏合并入口、按书隔离；搜索结果关键词居中显示。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.29-ios/Interline-0.4.29.ipa",
-    "sha256": "14708489517cb02b01a060d423f304d536c64eacc977ffa74b974b5cc59ab617",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.30-ios/Interline-0.4.30.ipa",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minOS": "16.0",
-    "size": 1962335,
-    "version": "0.4.29",
-    "build": 429
+    "size": 0,
+    "version": "0.4.30",
+    "build": 430
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.31/Interline-0.4.31.apk",
-    "sha256": "574f49ac3389cdb5061b05a6c996a70eb0e7066d7aca43df78ea0f94c2c27ab2",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.32/Interline-0.4.32.apk",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
     "minSdk": 26,
-    "version": "0.4.31",
-    "versionCode": 431,
-    "size": 8476262
+    "version": "0.4.32",
+    "versionCode": 432,
+    "size": 0
   },
   "notesUrl": "notes/0.4.27.md"
 }
