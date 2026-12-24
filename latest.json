@@ -1,24 +1,24 @@
 {
-  "version": "0.4.34",
-  "build": 434,
-  "versionCode": 437,
-  "publishedAt": "2026-12-18T16:05:32.000Z",
-  "notes": "Android 0.4.37：全量巡检（选区互斥/分页字体重排与跳转竞态/目录定位/预取卡死/时间线后台解析/评论包兜底/章号偏移不连续/滑杆草稿/搜索批量回传/弹层系统栏）+ 文件模块化拆分。",
+  "version": "0.4.35",
+  "build": 435,
+  "versionCode": 438,
+  "publishedAt": "2026-12-24T12:32:11.000Z",
+  "notes": "番外独立包适配（iOS 0.4.35 / Android 0.4.38）：书页正文与评论之间加番外下载卡；番外正文+评论独立包、段评打包侧重挂；番外独立阅读轨道与位置隔离，不串正文序号与进度；afterChapter 防剧透；收藏跳番外。",
   "ios": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.34-ios/Interline-0.4.34.ipa",
-    "sha256": "1392e6c9afcd3f46acd43dbfd8c39b4f8e4f17a88bb573eebf6f87410b99be2f",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.35-ios/Interline-0.4.35.ipa",
+    "sha256": "18814bbfccd28f6963a0f8859c8ff28c73630f2082f4a4c26f61dbcf931cf122",
     "minOS": "16.0",
-    "size": 2038827,
-    "version": "0.4.34",
-    "build": 434
+    "size": 2079533,
+    "version": "0.4.35",
+    "build": 435
   },
   "android": {
-    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.37/Interline-0.4.37.apk",
-    "sha256": "a50da4e2007ed5ec569d01ad9daf708cb83f9877521311159b3107366e030c13",
+    "url": "https://github.com/yhgeo/interline-release/releases/download/v0.4.38/Interline-0.4.38.apk",
+    "sha256": "fd7c596fee8b7e730674e15aa60ad3868a9ae7ac8eeffa086289b783f07031fc",
     "minSdk": 26,
-    "version": "0.4.37",
-    "versionCode": 437,
-    "size": 8525414
+    "version": "0.4.38",
+    "versionCode": 438,
+    "size": 8541798
   },
-  "notesUrl": "notes/0.4.37.md"
+  "notesUrl": "notes/0.4.38.md"
 }
